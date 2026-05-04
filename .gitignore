@@ -1,0 +1,9 @@
+.DS_Store
+*.csv
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.zip
+!specifications/ASA Coursework 1 Specifications.pdf
+!report.pdf
